@@ -20,6 +20,6 @@
 There will be a hardware setup guide and software setup guide. 
 Please click this hyperlink:[Sensor Package](https://github.com/OPEnSLab-OSU/eGreenHouse/wiki/Set-up-Guide-for-Sensor-Package)
 
-# Setup for HyperRail
+## Setup for HyperRail
 There will be a field setup guide and the software setup guide. 
 Please click this hyperlink:[HyperRail](https://github.com/OPEnSLab-OSU/eGreenHouse/wiki/Set-up-Guide-for-HyperRail)

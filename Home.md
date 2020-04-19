@@ -1,10 +1,10 @@
 
 ## Table of Contents
-- [Introduction] (#introduction)
+- [Introduction](#introduction)
 - [Objectives](#objectives)
 - [Features](#features)
-- [Setup for Sensor Package](#setup-sensor-package)
-- [Setup for HyperRail)(#setup-hyperrail)
+- [Setup for Sensor Package](#setup-for-sensor-package)
+- [Setup for HyperRail)(#setup-for-hyperrail)
 
 ## Introduction
 

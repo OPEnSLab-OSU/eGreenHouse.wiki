@@ -4,7 +4,7 @@
 - [Objectives](#objectives)
 - [Features](#features)
 - [Setup for Sensor Package](#setup-for-sensor-package)
-- [Setup for HyperRail)(#setup-for-hyperrail)
+- [Setup for HyperRail](#setup-for-hyperrail)
 
 ## Introduction
 

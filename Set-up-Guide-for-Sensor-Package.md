@@ -55,15 +55,15 @@ Once the Male Header Pins are connected to the sensor, these are the following t
 - **M0** -> **Sensor**
 - **USB** -> **G+**
 - **GND** -> **G0**
-- **D11** -> **TxD**
-- **D12** -> **RxD**
+- **D12** -> **TxD**
+- **D11** -> **RxD**
 
 Once that is connected to the board, turn the M0 board on and check if the K30 lights up. The lights will be flashing by every 5 ~ 10 seconds if it is connected. 
 
-For more information about the sensor, check out this [guide](http://co2meters.com/Documentation/Datasheets/DS_SE_0118_CM_0024_Revised9%20(1).pdf)
+For more information about the sensor, check out this link:[K30](http://co2meters.com/Documentation/Datasheets/DS_SE_0118_CM_0024_Revised9%20(1).pdf)
 
 ### SDS-011 Sensor Setup
-<a href="https://ibb.co/SdCQFf5"><img src="https://i.ibb.co/KLvNTKb/Nova-SDS011-laser-air-sensor-3-1000x1000.jpg" alt="Nova-SDS011-laser-air-sensor-3-1000x1000" border="0"></a><br /><a target='_blank' href='https://movieplotholes.com/iron-man-3'>iron man 3 clothes</a><br />
+<a href="https://ibb.co/SdCQFf5"><img src="https://i.ibb.co/KLvNTKb/Nova-SDS011-laser-air-sensor-3-1000x1000.jpg" alt="Nova-SDS011-laser-air-sensor-3-1000x1000" border="0"></a><br />
 
 In the Image above, you will see four arrows pointing to certain pin locations. Those are the four spots that must be soldered or at least connected to the M0 Board. These pins must be connected to the following pins below:
 
@@ -73,13 +73,22 @@ In the Image above, you will see four arrows pointing to certain pin locations. 
 - **TX1** -> **TX**
 - **RX0** -> **RX**
 
-For more information about the sensor, check out this [guide](https://www.hackair.eu/docs/sds011/)
+For more information about the sensor, check out this link:[SDS-011](https://www.hackair.eu/docs/sds011/)
 
 ### TSL2591 & SHT31-D Sensor Setup
 
 <a href="https://ibb.co/sCWpfpq"><img src="https://i.ibb.co/G9Hf6fR/TSl2591.jpg" alt="TSl2591" border="0"></a><br />
 <a href="https://ibb.co/vZqFJKD"><img src="https://i.ibb.co/Gcp6VbF/SHT31-D.jpg" alt="SHT31-D" border="0"></a><br />
 
+Both have the same pin connection between the M0 board and the sensors. The four yellow arrows are the ones that will be connected with the board. 
+
+- **M0** -> **Sensor**
+- **3V** -> **VIN**
+- **GND** -> **GND**
+- **SCL** -> **SCL**
+- **SDA** -> **SDA**
+
+To learn more about these sensors, check out these links:[TSL2591](https://learn.adafruit.com/adafruit-tsl2591/wiring-and-test), [SHT31-D](https://learn.adafruit.com/adafruit-sht31-d-temperature-and-humidity-sensor-breakout/wiring-and-test)
 
 
 # Software Setup for Sensor Package

@@ -1,18 +1,18 @@
 # Table of Contents
 - [Hardware Setup for Sensor Package](#Hardware-Setup-for-Sensor-Package)
-   - [Before You Start the Hardware...](#Before-You-Start-the-Hardware...)
+   - [Before You Start the Hardware](#Before-You-Start-the-Hardware)
    - [Hardware Setup](#Hardware-Setup)
       - [M0 Feather Board Setup](#M0-Feather-Board-Setup)
       - [K30 Sensor Setup](#K30-Sensor-Setup)
       - [SDS-011 Sensor Setup](#SDS-011-Sensor-Setup)
       - [TSL2591 & SHT31-D Sensor Setup](#TSL2591-&-SHT31-D-Sensor-Setup)
 - [Software Setup for Sensor Package](#Software-Setup-for-Sensor-Package)
-   - [Before You Start the Software...](#Before-You-Start-the-Software...)
+   - [Before You Start the Software](#Before-You-Start-the-Software)
    - [Software Setup](#Software-Setup)
 
 # Hardware Setup for Sensor Package
 ***
-## Before You Start the Hardware...
+## Before You Start the Hardware
 ***
 Before you start doing the setup for the eGreenHouse Sensor Package hardware setup, you need to get the right sensors and hardware to follow the order: 
 
@@ -98,7 +98,7 @@ To learn more about these sensors, check out these links:[TSL2591](https://learn
 
 # Software Setup for Sensor Package
 ***
-## Before You Start the Software...
+## Before You Start the Software
 ***
 Before you start doing the setup for the eGreenHouse Sensor Package software setup, you need these to continue to finish the setup of the software aspect correctly. 
 

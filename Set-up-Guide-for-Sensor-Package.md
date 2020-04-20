@@ -1,8 +1,16 @@
+# Table of Contents
+- [Hardware Setup for Sensor Package](#Hardware Setup for Sensor Package)
+- [Before You Start the Hardware...](#Before You Start the Hardware...)
+- [Hardware Setup](#Hardware Setup)
+- * [M0 Feather Board Setup](#M0 Feather Board Setup)
+- * [K30 Sensor Setup](#K30 Sensor Setup)
+- * [SDS-011 Sensor Setup](#SDS-011 Sensor Setup)
+- * [TSL2591 & SHT31-D Sensor Setup](TSL2591 & SHT31-D Sensor Setup)
+- [Software Setup for Sensor Package](Software Setup for Sensor Package)
 
+# Hardware Setup for Sensor Package
 
-## Hardware Setup for Sensor Package
-
-### Before You Start...
+## Before You Start the Hardware...
 Before you start doing the setup for of the eGreenHouse Sensor Package hardware setup, you need to get the right sensors and hardware to follow the order: 
 
 - Jump Wires (at least 16 female to male version)  <img src = "https://sharvielectronics.com/wp-content/uploads/2020/02/Jumper-Wire-%E2%80%93-Male-to-Female-Connector-1.jpg" alt = "Female to Male" width = "200" height = "200"></a>
@@ -30,9 +38,13 @@ If you don't have these sensors, cables, or pins, then check out these websites 
 
 Once you have all of the equipment, we are ready to start setting up the hardware.
 
+## Hardware Setup
+
+***
+
 ### M0 Feather Board Setup
 
-Need to add informations
+Need to add information
 
 ### K30 Sensor Setup
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/whJD7m6/K30.png" alt="K30" border="0"></a>
@@ -70,5 +82,5 @@ For more information about the sensor, check out this [guide](https://www.hackai
 
 
 
-## Software Setup for Sensor Package
+# Software Setup for Sensor Package
 ***

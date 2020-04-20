@@ -33,14 +33,15 @@ Once you have all of the equipment, we are ready to start setting up the hardwar
 
 ### K30 Sensor Setup
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/whJD7m6/K30.png" alt="K30" border="0"></a>
+
 In the image above, you will see four black dots on the K30 Sensor Layout. Those are the only four Male Header pins must be soldered. 
 Once the Male Header Pins are connected to the sensor, these are the following that needs to be connected to the M0 Board:
 
-**M0** -> **Sensor**
-**USB** -> **G+**
-**GND** -> **G0**
-**D11** -> **TxD**
-**D12** -> **RxD**
+- **M0** -> **Sensor**
+- **USB** -> **G+**
+- **GND** -> **G0**
+- **D11** -> **TxD**
+- **D12** -> **RxD**
 
 Once that is connected to the board, turn the M0 board on and check if the K30 lights up. The lights will be flashing by every 5 ~ 10 seconds if it is connected. 
 

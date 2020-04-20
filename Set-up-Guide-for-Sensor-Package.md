@@ -80,7 +80,7 @@ In the Image above, you will see four arrows pointing to certain pin locations. 
 
 For more information about the sensor, check out this link: [SDS-011](https://www.hackair.eu/docs/sds011/)
 
-### TSL2591 & SHT31-D Sensor Setup
+### TSL2591 & SHT31_D Sensor Setup
 ***
 <a href="https://ibb.co/sCWpfpq"><img src="https://i.ibb.co/G9Hf6fR/TSl2591.jpg" alt="TSl2591" border="0"></a><br />
 <a href="https://ibb.co/vZqFJKD"><img src="https://i.ibb.co/Gcp6VbF/SHT31-D.jpg" alt="SHT31-D" border="0"></a><br />

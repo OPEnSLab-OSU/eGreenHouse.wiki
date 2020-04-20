@@ -1,17 +1,20 @@
 # Table of Contents
 - [Hardware Setup for Sensor Package](#Hardware-Setup-for-Sensor-Package)
-- [Before You Start the Hardware...](#Before-You-Start-the-Hardware...)
-- [Hardware Setup](#Hardware-Setup)
-   - [M0 Feather Board Setup](#M0-Feather-Board-Setup)
-   - [K30 Sensor Setup](#K30-Sensor-Setup)
-   - [SDS-011 Sensor Setup](#SDS-011-Sensor-Setup)
-   - [TSL2591 & SHT31-D Sensor Setup](TSL2591-&-SHT31-D-Sensor-Setup)
+   - [Before You Start the Hardware...](#Before-You-Start-the-Hardware...)
+   - [Hardware Setup](#Hardware-Setup)
+      - [M0 Feather Board Setup](#M0-Feather-Board-Setup)
+      - [K30 Sensor Setup](#K30-Sensor-Setup)
+      - [SDS-011 Sensor Setup](#SDS-011-Sensor-Setup)
+      - [TSL2591 & SHT31-D Sensor Setup](TSL2591-&-SHT31-D-Sensor-Setup)
 - [Software Setup for Sensor Package](Software-Setup-for-Sensor-Package)
+   - [Before You Start the Software...](Before-You-Start-the-Software...)
+   - [Software Setup](#Software-Setup)
 
 # Hardware Setup for Sensor Package
-
+***
 ## Before You Start the Hardware...
-Before you start doing the setup for of the eGreenHouse Sensor Package hardware setup, you need to get the right sensors and hardware to follow the order: 
+***
+Before you start doing the setup for the eGreenHouse Sensor Package hardware setup, you need to get the right sensors and hardware to follow the order: 
 
 - Jump Wires (at least 16 female to male version)  <img src = "https://sharvielectronics.com/wp-content/uploads/2020/02/Jumper-Wire-%E2%80%93-Male-to-Female-Connector-1.jpg" alt = "Female to Male" width = "200" height = "200"></a>
 - K30 CO2 Sensor <img src = "https://cdn.shopify.com/s/files/1/0019/5952/products/K-30-CO2-Sensor_354x.jpg?v=1530214985" alt = "K30 Sensor" height = "200" width = "200"></a>
@@ -43,7 +46,7 @@ Once you have all of the equipment, we are ready to start setting up the hardwar
 ***
 
 ### M0 Feather Board Setup
-
+***
 Need to add information
 
 ### K30 Sensor Setup
@@ -95,3 +98,18 @@ To learn more about these sensors, check out these links:[TSL2591](https://learn
 
 # Software Setup for Sensor Package
 ***
+## Before You Start the Software...
+***
+Before you start doing the setup for the eGreenHouse Sensor Package software setup, you need these to continue to finish the setup of the software aspect correctly. 
+
+- Complete setup of eGreenHouse Sensor Package in the Hardwarpart. If you don't have it, please check out the Hardware setup above 
+- Micro USB Cable <img src = "https://images-na.ssl-images-amazon.com/images/I/71QGa1J%2BegL._AC_SX466_.jpg" alt = "Micro USB Cable" width = "100" height = "100"></a>
+- Internet Access
+- Laptop or PC to connect the Hardware to the upload program data into the board
+
+Once you have all of these, then you are ready to start the setup of the software part. 
+
+## Software Setup
+***
+
+

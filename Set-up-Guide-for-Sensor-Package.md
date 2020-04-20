@@ -118,4 +118,4 @@ In order to upload the code into the sensor package, we need to follow these ste
 3. Once all the installation is complete, download the master code from this GitHub page and open the Sensor Package file. 
 4. Connect the Sensor Package to the Computer and select upload.
 5. Once it says done in red, open Serial Monitor if it is measuring values.
-   - **Note**: For the K30 Sensor, it needs a 6 minutes warm-up to get accurate data value. 
+   - **Note**: For the K30 Sensor, it needs a 6 minutes warm-up time to get accurate data value. 

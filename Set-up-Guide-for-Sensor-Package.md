@@ -20,17 +20,24 @@ If you don't have these sensors, cables, or pins, then check out these websites 
 - [Adafruit for Male Header Pins for Sensors](https://www.adafruit.com/product/3002)
 - [Adafruit for TSL2591](https://www.adafruit.com/product/1980)
 - [Adafruit for SHT31-D](https://www.adafruit.com/product/2857)
-- [Micro USB Cable](https://www.amazon.com/Rankie-Micro-Charging-Braided-3-Pack/dp/B01JPDTZXK)
 - [CO2 Meter for K30 CO2 Sensor](https://www.co2meter.com/products/k-30-co2-sensor-module?variant=8463942)
 - [Banggood for SDS-011 Dust/Pollen Sensor](https://usa.banggood.com/Geekcreit-Nova-PM-Sensor-SDS011-High-Precision-Laser-PM2_5-Air-Quality-Detection-Sensor-Module-Tester-p-1144246.html?gmcCountry=US&currency=USD&createTmp=1&utm_source=googleshopping&utm_medium=cpc_bgcs&utm_content=frank&utm_campaign=pla-usg-all-pc&gclid=CjwKCAjw7e_0BRB7EiwAlH-goHRoam1sRP1legIxum7vzMSDH5jYJTYfD3zGB4sJjiVWu_l2HY_2XBoC26gQAvD_BwE&cur_warehouse=CN)
 - [Jumper Wires](https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78/)
+- [Micro USB Cable](https://www.amazon.com/Rankie-Micro-Charging-Braided-3-Pack/dp/B01JPDTZXK)
 - [Soldering Kit](https://www.amazon.com/gp/product/B07Q2B4ZY9)
 
 Once you have all of the equipment, we are ready to start setting up the hardware.
 
-### M0 Feather Board Set up
+### M0 Feather Board Setup
 
 
-###  
+### K30 Sensor Setup
+<img src = "https://ibb.co/cNxLm60" alt = "K30 Sensor Layout" boarder = "0"></a>
+
+### TSL2591 & SHT31-D Sensor Setup
+
+
+### SDS-011 Sensor Setup
+
 
 ## Software Setup for Sensor Package

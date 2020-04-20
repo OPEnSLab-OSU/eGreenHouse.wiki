@@ -2,10 +2,10 @@
 - [Hardware Setup for Sensor Package](#Hardware-Setup-for-Sensor-Package)
 - [Before You Start the Hardware...](#Before-You-Start-the-Hardware...)
 - [Hardware Setup](#Hardware-Setup)
-- * [M0 Feather Board Setup](#M0-Feather-Board-Setup)
-- * [K30 Sensor Setup](#K30-Sensor-Setup)
-- * [SDS-011 Sensor Setup](#SDS-011-Sensor-Setup)
-- * [TSL2591 & SHT31-D Sensor Setup](TSL2591-&-SHT31-D-Sensor-Setup)
+ * [M0 Feather Board Setup](#M0-Feather-Board-Setup)
+ * [K30 Sensor Setup](#K30-Sensor-Setup)
+ * [SDS-011 Sensor Setup](#SDS-011-Sensor-Setup)
+ * [TSL2591 & SHT31-D Sensor Setup](TSL2591-&-SHT31-D-Sensor-Setup)
 - [Software Setup for Sensor Package](Software-Setup-for-Sensor-Package)
 
 # Hardware Setup for Sensor Package

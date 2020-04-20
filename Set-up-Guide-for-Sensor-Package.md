@@ -1,3 +1,5 @@
+
+
 ## Hardware Setup for Sensor Package
 
 ### Before You Start...
@@ -63,8 +65,8 @@ For more information about the sensor, check out this [guide](https://www.hackai
 
 ### TSL2591 & SHT31-D Sensor Setup
 
-<a href="https://ibb.co/sCWpfpq"><img src="https://i.ibb.co/G9Hf6fR/TSl2591.jpg" alt="TSl2591" border="0"></a><br /><a target='_blank' href='https://movieplotholes.com/iron-man-3'>iron man 3 clothes</a><br />
-<a href="https://ibb.co/vZqFJKD"><img src="https://i.ibb.co/Gcp6VbF/SHT31-D.jpg" alt="SHT31-D" border="0"></a><br /><a target='_blank' href='https://movieplotholes.com/iron-man-3'>iron man 3 clothes</a><br />
+<a href="https://ibb.co/sCWpfpq"><img src="https://i.ibb.co/G9Hf6fR/TSl2591.jpg" alt="TSl2591" border="0"></a><br />
+<a href="https://ibb.co/vZqFJKD"><img src="https://i.ibb.co/Gcp6VbF/SHT31-D.jpg" alt="SHT31-D" border="0"></a><br />
 
 
 

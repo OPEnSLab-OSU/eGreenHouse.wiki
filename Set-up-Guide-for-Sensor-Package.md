@@ -32,7 +32,7 @@ Once you have all of the equipment, we are ready to start setting up the hardwar
 
 
 ### K30 Sensor Setup
-<img src = "https://ibb.co/cNxLm60" alt = "K30 Sensor Layout" boarder = "0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/ZhNmZB5/K30.png" alt="K30" border="0"></a>
 
 ### TSL2591 & SHT31-D Sensor Setup
 

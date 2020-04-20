@@ -7,11 +7,11 @@ Before you start doing the setup for of the eGreenHouse Sensor Package hardware 
 - K30 CO2 Sensor <img src = "https://cdn.shopify.com/s/files/1/0019/5952/products/K-30-CO2-Sensor_354x.jpg?v=1530214985" alt = "K30 Sensor" height = "200" width = "200"></a>
 - SDS-011 Dust/Pollen Sensor <img src = "https://c1.neweggimages.com/ProductImage/AEC9_1_20190711782936351.jpg?ex=2" alt = "SDS-011" height = "200" witdh = "200"></a>
 - TSL2591 Lux Sensor <img src = "https://cdn-shop.adafruit.com/970x728/1980-01.jpg" alt = "TSL2591 Sensor" width = "200" height = "200"></a>
-- SHT31-D Humanity and Temperature Sensor<img src = "https://cdn-shop.adafruit.com/970x728/2857-04.jpg" alt = "SHT031-D Sensor" width = "100" height = "100"></a>
+- SHT31-D Humanity and Temperature Sensor <img src = "https://cdn-shop.adafruit.com/970x728/2857-04.jpg" alt = "SHT031-D Sensor" width = "200" height = "200"></a>
 - M0 Feather Board with LoRa Radio <img src = "https://cdn-shop.adafruit.com/970x728/3178-07.jpg" alt = "M0 Feather Board with LoRa Radio" height = "200" width = "200"></a>
 - Female Header Pins for M0 Feather Board <img src = "https://cdn-shop.adafruit.com/970x728/2940-00.jpg" alt = "Header Pins" height = "200" witdh = "200"></a>
 - Mele Header Pins for Sensors (At least 16 of them) <img src = "https://cdn-shop.adafruit.com/970x728/3002-00.jpg" alt = "Male Header Pins" height = "200" width = "200"></a>
-- Micro USB Cable <img src = "https://images-na.ssl-images-amazon.com/images/I/71QGa1J%2BegL._AC_SX466_.jpg" alt = "Micro USB Cable" width = "200" height = "200"></a>
+- Micro USB Cable <img src = "https://images-na.ssl-images-amazon.com/images/I/71QGa1J%2BegL._AC_SX466_.jpg" alt = "Micro USB Cable" width = "100" height = "100"></a>
 - Soldering Kit 
 
 If you don't have these sensors, cables, or pins, then check out these websites to purchase them. 

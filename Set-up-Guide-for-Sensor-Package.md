@@ -7,10 +7,21 @@ Before you start doing the setup for of the eGreenHouse Sensor Package hardware 
 - K30 CO2 Sensor <img src = "https://cdn.shopify.com/s/files/1/0019/5952/products/K-30-CO2-Sensor_354x.jpg?v=1530214985" alt = "K30 Sensor" height = "100" width = "100"></a>
 - SDS-011 Dust/Pollen Sensor <img src = "https://c1.neweggimages.com/ProductImage/AEC9_1_20190711782936351.jpg?ex=2" alt = "SDS-011" height = "100" witdh = "100"></a>
 - TSL2591 Lux Sensor <img src = "https://cdn-shop.adafruit.com/970x728/1980-01.jpg" alt = "TSL2591 Sensor" width = "100" height = "100"></a>
-- SHT031-D Humanity and Temperature Sensor<img src = "https://cdn-shop.adafruit.com/970x728/2857-04.jpg" alt = "SHT031-D Sensor" width = "100" height = "100"></a>
-- M0 Feather Board <img src = "https://cdn-shop.adafruit.com/970x728/2772-03.jpg" alt = "M0 Feather Board" height = "100" width = "100></a>
-- Header Pins for M0 Feather Board <img = src "https://cdn-shop.adafruit.com/970x728/2886-01.jpg" alt = "Header Pins" height = "100" witdh = "100></a>
+- SHT31-D Humanity and Temperature Sensor<img src = "https://cdn-shop.adafruit.com/970x728/2857-04.jpg" alt = "SHT031-D Sensor" width = "100" height = "100"></a>
+- M0 Feather Board with LoRa Radio <img src = "https://cdn-shop.adafruit.com/970x728/3178-07.jpg" alt = "M0 Feather Board with LoRa Radio" height = "100" width = "100"></a>
+- Female Header Pins for M0 Feather Board <img = src "https://cdn-shop.adafruit.com/970x728/2940-00.jpg" alt = "Header Pins" height = "100" witdh = "100"></a>
 - Micro USB Cable <img src = "https://images-na.ssl-images-amazon.com/images/I/71QGa1J%2BegL._AC_SX466_.jpg" alt = "Micro USB Cable" width = "100" height = "100"></a>
+
+If you don't have these sensors, cables, or pins, then check out these websites to purchase them. 
+-[Adafruit for M0 Feather Board with LoRa Radio](https://www.adafruit.com/product/3178)
+-[Female Header Pins for M0 Board](https://www.adafruit.com/product/2940)
+-[Adafruit for TSL2591](https://www.adafruit.com/product/1980)
+-[Adafruit for SHT31-D](https://www.adafruit.com/product/2857)
+-[Micro USB Cable](https://www.amazon.com/Rankie-Micro-Charging-Braided-3-Pack/dp/B01JPDTZXK)
+-[CO2 Meter for K30 CO2 Sensor](https://www.co2meter.com/products/k-30-co2-sensor-module?variant=8463942)
+-[Banggood for SDS-011 Dust/Pollen Sensor](https://usa.banggood.com/Geekcreit-Nova-PM-Sensor-SDS011-High-Precision-Laser-PM2_5-Air-Quality-Detection-Sensor-Module-Tester-p-1144246.html?gmcCountry=US&currency=USD&createTmp=1&utm_source=googleshopping&utm_medium=cpc_bgcs&utm_content=frank&utm_campaign=pla-usg-all-pc&gclid=CjwKCAjw7e_0BRB7EiwAlH-goHRoam1sRP1legIxum7vzMSDH5jYJTYfD3zGB4sJjiVWu_l2HY_2XBoC26gQAvD_BwE&cur_warehouse=CN)
+-[Jumper Wires](https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78/)
+
 
 
 ## Software Setup for Sensor Package

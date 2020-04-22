@@ -21,7 +21,7 @@ Oregon State University’s Nursery Research and Extension and the Openly Publis
   - K30 CO2 sensor.
   - TSL2591 luminosity sensor.
   - SHT31-D temperature + relative humidity sensor.
-  - SDS-011 particle sensor (dust/pollen) (Note: Only uses for the fan feature, not for measuring yet).
+
 - The HyperRail hub 
   - Adafruit Feather M0 Basic + nRF shield. 
 There is a separate repository for the HyperRail: https://github.com/OPEnSLab-OSU/HyperRail

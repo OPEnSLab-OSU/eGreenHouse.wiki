@@ -5,7 +5,7 @@
 
 ## Software Setup for HyperRail
 ***
-In order to upload the code into the sensor package, we need to follow these steps.
+In order to upload the code to the HyperRail and set up the GUI, we need to follow these steps.
 1. Set up Arduino: You can check this [page](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup) to set up Arduino. 
 2. Set up Loom: You can check this [page](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation) to set up Loom.
    - To learn about Loom, check out this [GitHub Page of Loom](https://github.com/OPEnSLab-OSU/Loom/wiki)

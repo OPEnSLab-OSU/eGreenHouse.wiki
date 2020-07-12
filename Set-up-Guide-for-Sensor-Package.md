@@ -52,9 +52,11 @@ Once you have all of the equipment, we are ready to start setting up the hardwar
 
 ### M0 Feather Board and M0 Adalogger Setup
 ***
-- You can find the M0 Feather Board setup guide [here](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/assembly).
+- You can find the M0 Feather Board setup guide [here](https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/assembly).
 - You can find the M0 Adalogger FeatherWing with RTC and SD guide [here](https://learn.adafruit.com/adafruit-adalogger-featherwing/assembly).
   - Or you can just look at the M0 Feather Board setup guide. There are exactly the same. 
+
+Once you are done soldering the M0 Feather Board, then check out [here](https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/antenna-options#ufl-antenna-2432562-6) to know how to install LoRa.  
 
 
 ### K30 Sensor Setup

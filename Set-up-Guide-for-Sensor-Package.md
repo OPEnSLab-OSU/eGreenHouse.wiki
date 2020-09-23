@@ -69,7 +69,7 @@ Once the Male Header Pins are connected to the sensor, these are the following t
 - **M0** --> **Sensor**
 - **USB** --> **G+**
 - **GND** --> **G0**
-- **D12** --> **TxD**
+- **D13** --> **TxD**
 - **D11** --> **RxD**
 
 Once that is connected to the board, turn the M0 board on and check if the K30 lights up. The lights will be flashing by every 5 ~ 10 seconds if it is connected. 
